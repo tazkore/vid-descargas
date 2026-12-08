@@ -4,13 +4,15 @@ Aquí se descarga **v!d by Kold.Gold**, la app de videos con agentes de IA. Es e
 
 ## Descargar
 
-Ve a **[la última versión](https://github.com/tazkore/vid-descargas/releases/latest)** y elige tu sistema:
+Estos enlaces bajan siempre la versión más nueva:
 
-| Sistema | Archivo |
+| Sistema | Descarga |
 | --- | --- |
-| Windows 10 u 11 | `vid-koldgold-Setup-<versión>.exe` |
-| Mac con Apple Silicon (M1 o más nuevo) | `vid-koldgold-<versión>-mac-arm64.dmg` |
-| Mac con Intel | `vid-koldgold-<versión>-mac-x64.dmg` |
+| Windows 10 u 11 | [vid-koldgold-Setup.exe](https://github.com/tazkore/vid-descargas/releases/latest/download/vid-koldgold-Setup.exe) |
+| Mac con Apple Silicon (M1 o más nuevo) | [vid-koldgold-mac-arm64.dmg](https://github.com/tazkore/vid-descargas/releases/latest/download/vid-koldgold-mac-arm64.dmg) |
+| Mac con Intel | [vid-koldgold-mac-x64.dmg](https://github.com/tazkore/vid-descargas/releases/latest/download/vid-koldgold-mac-x64.dmg) |
+
+También están en **[la última versión](https://github.com/tazkore/vid-descargas/releases/latest)**, con su número en el nombre. En las apps Agentes KG Staff y Clientes, el botón **v!d** la abre si ya está instalada o la descarga si no. v!d avisa abajo cuando hay una versión nueva.
 
 `SHA256SUMS.txt` trae las sumas de verificación.
 
@@ -21,7 +23,7 @@ Ve a **[la última versión](https://github.com/tazkore/vid-descargas/releases/l
 
 ## Activar tu licencia
 
-Al abrir v!d, escribe tu clave (`VID-XXXXX-XXXXX-XXXXX-XXXXX`) y pulsa **Activar**. También está en **Opciones → Licencia**. Cada licencia sirve hasta en 2 computadoras y se renueva cada mes.
+Al abrir v!d, pulsa **Entrar con tu cuenta de Kold.Gold** y entra con Google, igual que en Agentes KG: vale para el staff y para las agencias activas. También puedes escribir tu clave (`VID-XXXXX-XXXXX-XXXXX-XXXXX`) y pulsa **Activar**. También está en **Opciones → Licencia**. Cada licencia sirve hasta en 2 computadoras y se renueva cada mes.
 
 ¿No tienes clave o necesitas renovarla? Escribe a **operaciones@kold.gold**.
 
